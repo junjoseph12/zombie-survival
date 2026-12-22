@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "zombie-game",
+    "slug": "zombie-game",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "icon": "./assets/app-icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-audio"
+    ]
+  }
+}
